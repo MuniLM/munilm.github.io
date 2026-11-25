@@ -18,8 +18,10 @@
 
 | Route | Status | Purpose |
 | :--- | :---: | :--- |
-| **[`/`](https://munilm.github.io/)** | **Live** | **MuniLM Prototype Workspace** — Top-level hub featuring **`MuniLM Launch`** (`Live (Vault)`) above the 4 prototype modules (`ACFR Extraction` [`Live`], `Official Statement XBRL` [`Offline`], `Internal Data Catalog` [`Offline`], `External Data Catalog` [`Offline`]). |
+| **[`/`](https://munilm.github.io/)** | **Live** | **MuniLM Prototype Workspace** — Top-level hub featuring **`MuniLM Launch`** (`Live (Vault)`), **`PROTOTYPE MODULES`** (`ACFR Extraction` [`Live`], `Municipal ESG Materiality Map` [`Live (Vault)`], `Official Statement XBRL` [`Offline`], `Internal Data Catalog` [`Offline`], `External Data Catalog` [`Offline`]), and **`COMPETITOR ANALYSIS`** (`Atlas Muni` [`Live (Vault)`]). |
 | **[`/launch/`](https://munilm.github.io/launch/)** | **Live (Vault)** | **MuniLM Launch — Investor Readiness & Roadshow Task Manager** — Collapsible 5-phase & task rollups, inline task/subtask editing, draggable Gantt timelines, Table & Kanban boards, and `.xlsx` / `.json` snapshot sync. |
+| **[`/esg-materiality-map/`](https://munilm.github.io/esg-materiality-map/)** | **Live (Vault)** | **Municipal Bond & Public Finance ESG Materiality Map** — 3D public-finance materiality report (`14` Sectors &times; `32` Key Issues), FiSC 4-layer overlapping-jurisdiction standardization (`218` cities), and `$0` open-data pipeline. |
+| **[`/atlas-muni/`](https://munilm.github.io/atlas-muni/)** | **Live (Vault)** | **Competitor Analysis: Atlas Muni** — Forensic reverse-engineering of Credit Score & Financial Health formulas and the 3-tier / Census `ST_Union` Special-Purpose District GIS boundary library (`12,241` custom shapes). |
 | **[`/acfr-extraction/`](https://munilm.github.io/acfr-extraction/)** | **Live** | **Municipal ACFR-to-XBRL Workstations Hub** — Entry hub for US GRIP 2022 & UMich CLOSUP workstations, headline verification strip, and vault unlock bar. |
 | **[`/milwaukee-fy2025/`](https://munilm.github.io/milwaukee-fy2025/)** | **Live (Vault)** | Flagship full-GAAP municipal workstation (*City of Milwaukee, WI — FY2025 ACFR*). |
 | **[`/boston-fy2025/`](https://munilm.github.io/boston-fy2025/)** | **Live (Vault)** | Full-GAAP municipal workstation (*City of Boston, MA — FY2025 ACFR*). |
