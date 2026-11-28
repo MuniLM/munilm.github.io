@@ -41,10 +41,11 @@ Because `MuniLM/munilm.github.io` has **`PUBLIC`** GitHub visibility and `.nojek
 
 External partners, researchers, and investors hold deep links into this domain. Agents MUST preserve backward compatibility across all published routes:
 
-- `/` — Top-level **MuniLM Prototype Workspace** featuring `MuniLM Launch` (`./launch/`), `PROTOTYPE MODULES` (`ACFR Extraction` [`Live`], `Municipal ESG Materiality Map` [`Live`], `Official Statement XBRL` [`Offline`], `Internal Data Catalog` [`Offline`], `External Data Catalog` [`Offline`]), and `COMPETITOR ANALYSIS` (`Atlas Muni` [`Live`]).
+- `/` — Top-level **MuniLM Prototype Workspace** featuring `MuniLM Launch` (`./launch/`), `PROTOTYPE MODULES` (`ACFR Extraction` [`Live`], `Municipal ESG Materiality Map` [`Live`], `Official Statement XBRL` [`Offline`], `Internal Data Catalog` [`Offline`], `External Data Catalog` [`Offline`]), and `COMPETITOR ANALYSIS` (`Atlas Muni` [`Live`], `Stanford Municipal Finance` [`Live`]).
 - `/launch/` — Vault-encrypted **MuniLM Launch (Investor Readiness & Roadshow Task Manager)**.
-- `/esg-materiality-map/` — Vault-encrypted **Municipal Bond & Public Finance ESG Materiality Map** report.
-- `/atlas-muni/` — Vault-encrypted **Competitor Analysis: Atlas Muni** reverse-engineering & GIS report.
+- `/esg-materiality-map/` — Vault-encrypted **Municipal Bond & Public Finance ESG Materiality Map** interactive working paper & research memo.
+- `/atlas-muni/` — Vault-encrypted **Competitor Analysis: Atlas Muni** interactive working paper & research memo.
+- `/stanford-municipal-finance/` — Vault-encrypted **Competitor Analysis: Stanford Municipal Finance** interactive working paper & research memo.
 - `/acfr-extraction/` — **Municipal ACFR-to-XBRL Workstations** sub-page.
 - `/benchmark/` — Vault-encrypted **Executive & Technical Benchmark Report**.
 - `/milwaukee-fy2025/`, `/boston-fy2025/`, `/tampa-fy2025/`, `/denver-water-fy2024/`, `/alpha-park-fy2025/` — Canonical city workstation slugs (do not rename or nest under `/acfr-extraction/` without explicit redirect pages).
