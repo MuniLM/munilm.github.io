@@ -1,10 +1,10 @@
 {
   "edition": "public",
   "pmtiles_archives": 14,
-  "pmtiles_mb": 218.82,
+  "pmtiles_mb": 227.66,
   "parquet_views": 26,
-  "parquet_mb": 20.93,
-  "meta_kb": 25.3,
-  "total_mb": 239.78,
-  "elapsed_seconds": 2.24
+  "parquet_mb": 22.02,
+  "meta_kb": 25.5,
+  "total_mb": 249.7,
+  "elapsed_seconds": 2.35
 }
