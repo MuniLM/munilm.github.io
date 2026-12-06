@@ -5,6 +5,9 @@
 *.pem
 *vault_key*
 *invite_key*
+*valut_key*
+*_key.txt
+*-key.txt
 *.unencrypted.html
 showcase_bundle.json
 

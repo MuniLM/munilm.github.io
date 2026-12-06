@@ -45,6 +45,7 @@ External partners, researchers, and investors hold deep links into this domain. 
 - `/launch/` — Vault-encrypted **MuniLM Launch (Investor Readiness & Roadshow Task Manager)**.
 - `/esg-materiality-map/` — Vault-encrypted **Municipal Bond & Public Finance ESG Materiality Map** interactive working paper & research memo.
 - `/munilm-infrastructure/` — Vault-gated **MuniLM Infrastructure** 50-state U.S. Grid, Public Power & Data Center Tax-Base Siting workstation (`PMTiles v3` + `DuckDB-Wasm` over open public-edition Parquet marts).
+- `/munilm-infrastructure-research/` — Vault-encrypted **MuniLM Infrastructure Research** (data providers, provenance audit, build forensics): interactive atlas, original paper, NotebookLM link and media tabs. Listed with the ESG map under the **RESEARCH** section of the portal index. Compiled from `<XBRL_REPO_ROOT>/prototype/hitl_showcase/infra_research_data.py` + `raw_research/infrastructure_build_research.md`.
 - `/atlas-muni/` — Vault-encrypted **Competitor Analysis: Atlas Muni** interactive working paper & research memo.
 - `/stanford-municipal-finance/` — Vault-encrypted **Competitor Analysis: Stanford Municipal Finance** interactive working paper & research memo.
 - `/acfr-extraction/` — **Municipal ACFR-to-XBRL Workstations** sub-page.
